@@ -24,7 +24,7 @@
   /* 首页 Hero 依赖此标记决定是否等待 complete 事件再入场 */
   window.__VIRIDANCE_INTRO_BOOTSTRAPPED__ = true;
 
-  var FRAME_SRC = 'intro/motion-intro.html?forceMotion=1';
+  var FRAME_SRC = 'intro/motion-intro.html?forceMotion=1&v=20261202-1';
   var MSG_TYPE = 'viridance:motion-intro';
   var DONE_REASONS = { complete: 'natural', skip: 'skip' };
 
@@ -171,7 +171,7 @@
     mount();
 
     // 兜底：若动画因任何原因未发来完成消息（加载异常/浏览器限制），
-    // 在总时长(10.25s)+较大缓冲后强制进入首页，避免用户被卡住。
+    // 在总时长(8.20s)+充足缓冲后强制进入首页，避免用户被卡住。
     window.setTimeout(function () { finish('complete'); }, 12000);
   }
 

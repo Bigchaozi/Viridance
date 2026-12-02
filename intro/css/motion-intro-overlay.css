@@ -25,11 +25,12 @@
   background: #ffffff;
 }
 
-/* 跳过按钮：与旧版 intro-skip 视觉一致（右下角胶囊，置于 iframe 之上） */
+/* 跳过按钮：与旧版 intro-skip 视觉一致（底部水平居中胶囊，置于 iframe 之上） */
 .motion-intro-root__skip {
   position: absolute;
-  right: clamp(16px, 3vw, 34px);
+  left: 50%;
   bottom: clamp(16px, 3vw, 30px);
+  transform: translateX(-50%);
   z-index: 2;
   padding: 10px 20px;
   border: 1px solid rgba(23, 37, 31, 0.28);
